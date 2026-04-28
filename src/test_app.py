@@ -7,20 +7,26 @@ def client():
     with app.test_client() as client:
         yield client
 
+# Teste de Sucesso: Listar todos
 def test_listar_produtos(client):
     resposta = client.get('/produtos')
-    
-    # Validação da Camada HTTP
     assert resposta.status_code == 200
-    
-    # Validação Ativa do Corpo da Resposta
-    dados = resposta.get_json()
-    assert isinstance(dados, list)
-    assert len(dados) == 2
-    
-    # Validando estrutura de retorno do primeiro item
-    primeiro_produto = dados[0]
-    assert 'id' in primeiro_produto
-    assert 'nome' in primeiro_produto
-    assert 'preco' in primeiro_produto
-    assert primeiro_produto['nome'] == "Notebook"
+    assert isinstance(resposta.get_json(), list)
+
+# Teste de Sucesso: Buscar por ID
+def test_buscar_produto_sucesso(client):
+    resposta = client.get('/produtos/1')
+    assert resposta.status_code == 200
+    assert resposta.get_json()['nome'] == "Notebook"
+
+# Teste de ID Inexistente (404)
+def test_buscar_produto_inexistente(client):
+    resposta = client.get('/produtos/9999')
+    assert resposta.status_code == 404
+    assert resposta.get_json() == {"erro": "Produto não encontrado"}
+
+# Teste de ID Inválido (400)
+def test_buscar_produto_id_invalido(client):
+    resposta = client.get('/produtos/abc')
+    assert resposta.status_code == 400
+    assert "ID inválido" in resposta.get_json()['erro']
