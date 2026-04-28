@@ -1,14 +1,12 @@
-<div align="center">
-  <img src="C:\Users\aluno.SENACLAB\.gemini\antigravity\brain\4688511f-1201-413f-bfc4-54383e9191da\integration_tests_banner_1777404551003.png" width="100%" alt="Banner Integration Tests" />
+![Banner Integration Tests](C:\Users\aluno.SENACLAB\.gemini\antigravity\brain\4688511f-1201-413f-bfc4-54383e9191da\integration_tests_banner_1777404551003.png)
 
-  # 🧪 Testes de Integração com Python & Flask
-  
-  > Suite de testes automatizados para validação de APIs REST utilizando **Flask**, **Pytest** e **Coverage**.
-  
-  [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-  [![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
-  [![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)](https://docs.pytest.org/)
-</div>
+# 🧪 Testes de Integração com Python & Flask
+
+> Suite de testes automatizados para validação de APIs REST utilizando **Flask**, **Pytest** e **Coverage**.
+
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
+[![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)](https://docs.pytest.org/)
 
 ---
 
@@ -70,6 +68,6 @@ pytest --cov=src --cov-report=term-missing
 
 ---
 
-<div align="center">
-  <p>Foco em Qualidade e Confiabilidade 🛡️</p>
-</div>
+---
+
+Foco em Qualidade e Confiabilidade 🛡️
